@@ -1,1 +1,1 @@
-wiki写在码云上了，这里懒得再写了。。。[传送地址](https://gitee.com/JoshCai/MDWechat/wikis)
+Wiki写在码云上了，这里就懒得写了。。。[传送地址](https://gitee.com/JoshCai/MDWechat/wikis)
